@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background-image: linear-gradient(to right, #8349a3, #37315b);
+    height: 100%;
+    width: 100%;
+}
+
+h2 {
+    text-align: center;
+    padding: 30px 0px;
+    color: white;
+    text-transform: uppercase;
+}
+
+span {
+    color: #75f9ff;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 10px;
+}
+
+.inputField {
+    width: 17rem;
+    padding: 8px 9px;
+    font-size: 17px;
+    border: none;
+    border-radius: 5px;
+}
+
+.inputField:focus-visible{
+    outline: none;
+    border: 1.2px solid #75f9ff;
+}
+
+#btn {
+    padding: 10px 15px;
+    font-size: 15px;
+    border: none;
+    background-color: #75f9ff;
+    color: black;
+    text-transform: uppercase;
+    font-weight: 500;
+    border-radius: 5px;
+    transition: all ease 0.2s;
+    cursor: pointer;
+}
+
+#btn:hover {
+    background-color: #001656;;
+    color: #75f9ff;
+}
+
+.todo-lists-elem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.main-todo-div {
+    display: flex;
+    /* gap: 182px; */
+    padding-top: 40px;
+    align-items: center;
+}
+
+.main-todo-div li {
+    list-style-type: circle;
+    color: white;
+    font-size: 17px;
+    width: 301px;
+}
+
+
+.deleteBtn {
+    padding: 9px 11px;
+    font-size: 12px;
+    border: none;
+    background-color: #75f9ff;
+    color: black;
+    text-transform: uppercase;
+    font-weight: 500;
+    border-radius: 5px;
+    transition: all ease 0.2s;
+    cursor: pointer;
+}
+
+.deleteBtn:hover {
+    background-color: #001656;
+    color: #75f9ff;
+}
